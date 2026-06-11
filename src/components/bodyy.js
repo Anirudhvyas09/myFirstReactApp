@@ -12,7 +12,7 @@ const Bodyy = () => {
             <th>ID</th>
             <th>Name</th>
             <th>Email</th>
-            <th>Role</th>
+            <th>Jhol</th>
           </tr>
         </thead>
         <tbody>
